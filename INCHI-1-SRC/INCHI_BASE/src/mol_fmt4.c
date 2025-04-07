@@ -1302,7 +1302,7 @@ int OrigAtData_WriteToSDfile(const ORIG_ATOM_DATA *inp_at_data,
         goto write_data_items;
     }
 
-    OrigAtData_WriteToSDfileHeaderAndCountThings((ORIG_ATOM_DATA *)inp_at_data,
+    OrigAtData_WriteToSDfileHeaderAndCountThings((const ORIG_ATOM_DATA *) inp_at_data,
                                                  fcb, name, comment,
                                                  bChiralFlag, bAtomsDT,
                                                  szLabel, szValue,
